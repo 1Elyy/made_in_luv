@@ -1,25 +1,52 @@
-# Terms of Service — PFP Bot
-
-Last updated: June 2026
-
-## Usage
-By adding PFP Bot to your server, you agree to these terms.
-
-## Acceptable Use
-- You may not use the bot to post illegal, harmful, or 
-  copyrighted content.
-- You may not attempt to abuse, exploit, or reverse-engineer 
-  the bot.
-- Server administrators are responsible for how the bot is 
-  used in their servers.
-
-## Disclaimer
-PFP Bot is provided as-is. We are not responsible for any 
-content posted through the bot by server administrators.
-
-## Changes
-These terms may be updated at any time. Continued use of 
-the bot means you accept the updated terms.
-
-## Contact
-Discord: 1.ely
+pfp bot: Terms of Service
+Effective date: December 6, 2026 · Website: https://pfpbot.net · Support server: https://discord.gg/luvly
+These Terms of Service ("Terms") govern your use of pfp bot ("the bot", "we", "us"), a Discord application, and of any related website or support server. By adding the bot to a server, using its commands, or interacting with its features, you agree to these Terms. If you do not agree, do not use the bot. Our Privacy Policy explains what data we handle and forms part of these Terms.
+1. Who can use the bot
+You must follow the Discord Terms of Service, the Discord Community Guidelines and the Discord Developer Policy at all times. You must be old enough to use Discord in your country (at least 13, or higher where local law requires). If you add the bot to a server, you must have the permission to manage that server, and you confirm that you are allowed to do so on behalf of its owner and staff.
+2. What the bot does
+pfp bot provides profile-picture and GIF feeds, moderation and server-management tools, logging, tickets, giveaways, levels and activity statistics, music playback, utility, information and fun commands, roleplay GIFs, image tools, optional AI features, and other community features. Commands work with a prefix (for example ,) and as slash commands. Features may be added, changed, limited or removed at any time, and some commands have cooldowns or daily limits (for example, a limited number of ask questions per day).
+3. Server owners and administrators
+The person who adds or configures the bot in a server is responsible for how it is used there. In particular, server owners and administrators:
+• decide which features are turned on, which channels and roles they affect, and who is allowed to use which commands;
+• are responsible for the actions taken with moderation commands (such as ban, kick, mute, purge, nuke, anti-nuke and anti-raid settings, auto-moderation and role tools). The bot only carries out what staff instruct or configure; we are not responsible for moderation decisions;
+• must tell their members about logging, tracking and similar features they turn on (for example message logs, invite tracking, activity counts, tickets), and must follow the law and Discord's rules that apply to their community;
+• must keep the bot's permissions limited to what they are comfortable with, and are responsible for their own channel and role setup.
+4. Acceptable use
+You agree not to:
+• use the bot to harass, threaten, dox, stalk or abuse others, or to post or generate illegal content, content that sexualizes minors, extremist content, or content that breaks Discord's rules;
+• spam commands, try to avoid cooldowns or daily limits, or deliberately overload the bot or its integrations;
+• try to find or exploit bugs, access data you are not allowed to see, bypass permission checks, or interfere with other servers (for example through the Partner Network);
+• reverse engineer, scrape, resell or redistribute the bot, its commands, images, or data, or run your own copy using our branding;
+• use the bot to copy, upload or redistribute emoji, stickers, images, music or other material you have no right to use. Commands such as steal, enlarge, recolor and music playback only work with content that already exists on Discord or on third-party sites; you are responsible for having the rights to use it;
+• use the AI and transcription features to create harmful, deceptive or unlawful content, or to submit passwords, payment details, health data or other sensitive information.
+We may block users, servers or content, change what a command is allowed to do, or remove the bot from a server without notice if these rules are broken or if we think it is necessary to protect people or the service.
+5. Your content
+You keep the rights to everything you post. To make the bot work, you give us a limited, non-exclusive, worldwide permission to receive, process, temporarily keep and display your content (for example messages that contain commands, images you ask the bot to process, names and avatars) only as needed to run the features you use. You are responsible for the content you submit and for having the right to submit it. We do not claim ownership of it, and we do not use your messages to train AI models.
+6. AI, transcription and generated results
+Some commands send what you type or upload to outside providers, for example ask (answers are generated by an AI model), transcribe and voice-memo transcription (speech to text), and shazam (song recognition). Results can be wrong, incomplete or out of date. They are not professional, legal, medical or financial advice, and you should check anything important yourself. Using these commands means you agree that the text or audio you provide is sent to the provider that powers them, as described in the Privacy Policy.
+7. Music and third-party services
+The bot does not host or own any music, video or other third-party content. Music commands look up song information and play audio from services such as Deezer, Spotify (song information), YouTube and internet radio. Other commands use services such as Last.fm, Google, TMDB, Reddit, Steam, Roblox, NameMC and similar sites. Those services have their own terms and privacy rules, they can change or stop at any time, and we do not control them or promise that they will keep working. You must follow their terms when you use features that depend on them.
+8. Premium
+Some features are marked Premium and are enabled per server. Premium is unlocked by supporting the bot through the donation link we provide, or is given by us at our discretion. Payments are processed by an outside payment provider; we do not receive or store your card details. Unless the law of your country says otherwise, payments and donations are voluntary and non-refundable, and Premium is a convenience, not a guarantee of any specific feature or level of service. We may change the Premium features, and we may remove Premium from a server that breaks these Terms.
+9. Partner Network
+The Partner Network is an optional program that only a server's owner can join. If you join, you agree that your server's name, invite link, member and join statistics and topic may be shared with the other servers in the network and with the bot owner, and that the bot may create an invite for your server and post a list of partner servers in a locked channel. You may leave with network quit. We may remove a server from the network at any time, for example if the setup is changed or the server breaks the rules.
+10. Privacy and your data
+How we handle personal data is described in the Privacy Policy. In short: you can see what is stored with privacy, and you can delete the data stored about you with deletemydata (alias forgetme). Moderation records, tickets and appeals belong to the server's staff and are not deleted by that command.
+11. Availability and changes
+We try to keep the bot online, but we do not promise that it will always be available, error-free or secure. It may go down for maintenance, updates, Discord outages or reasons outside our control. We may change, pause or end the bot or any feature at any time, with or without notice.
+12. Intellectual property
+The bot's code, design, name, logo, images and other materials belong to us or our licensors and are protected by law. We give you a limited, revocable, non-transferable permission to use the bot as intended under these Terms. All other rights are reserved. Names and logos of other companies belong to them.
+13. Disclaimer
+The bot is provided "as is" and "as available", without warranties of any kind, express or implied, including fitness for a particular purpose, accuracy, reliability or non-infringement. We do not guarantee that commands will work, that moderation tools will stop every attack, or that data will never be lost.
+14. Limitation of liability
+To the fullest extent the law allows, we are not liable for any indirect, incidental, special or consequential damages, or for lost data, lost profits, lost members, server damage, bans or removed roles or channels, arising from your use of (or inability to use) the bot, even if we were told this could happen. Where the law does not allow a limit, our total liability is limited to the amount you paid us, if anything, in the 12 months before the claim. Nothing in these Terms limits rights you cannot lose under the law where you live.
+15. Indemnity
+You agree to cover and hold us harmless from claims, losses and costs that come from your breach of these Terms, from the way you or your server use the bot, or from content you submit.
+16. Ending your use
+You can stop at any time by removing the bot from your server and, if you wish, using deletemydata. We may suspend or end your access, or a server's access, at any time if we think these Terms are broken or if it is needed to keep the bot or other people safe. Sections that by their nature should survive (for example 5, 12, 13, 14, 15 and 18) will continue after that.
+17. Changes to these Terms
+We may update these Terms from time to time. The "Effective date" at the top shows the latest version. If you keep using the bot after a change, you accept the new Terms. For important changes we will try to announce them in the support server or on the website.
+18. Governing law
+These Terms are governed by the laws of [your country / state], without regard to conflict-of-law rules, and disputes will be handled by the competent courts of [your city / country], unless the mandatory law where you live says otherwise.
+19. Contact
+Questions or reports about these Terms: join the support server at https://discord.gg/luvly or visit https://pfpbot.net.
