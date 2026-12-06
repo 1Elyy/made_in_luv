@@ -1,4 +1,5 @@
 pfp bot: Terms of Service
+
 Effective date: December 6, 2026 · Website: https://pfpbot.net · Support server: https://discord.gg/luvly
 These Terms of Service ("Terms") govern your use of pfp bot ("the bot", "we", "us"), a Discord application, and of any related website or support server. By adding the bot to a server, using its commands, or interacting with its features, you agree to these Terms. If you do not agree, do not use the bot. Our Privacy Policy explains what data we handle and forms part of these Terms.
 1. Who can use the bot
